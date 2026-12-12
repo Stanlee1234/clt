@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clt"
+version = "0.1.0"
+dependencies = ["typer"]
+
+[project.scripts]
+mycli = "cool_clt.main:app"
