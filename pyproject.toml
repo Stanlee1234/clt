@@ -8,4 +8,4 @@ version = "0.1.0"
 dependencies = ["typer"]
 
 [project.scripts]
-mycli = "cool_clt.main:app"
+greet = "cool_clt.main:app"

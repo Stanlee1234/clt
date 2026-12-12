@@ -1,2 +1,2 @@
 [console_scripts]
-mycli = cool_clt.main:app
+greet = cool_clt.main:app
